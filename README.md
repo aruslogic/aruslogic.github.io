@@ -1,4 +1,4 @@
-# ARUS LOGIC website � V1.0
+# ARUS LOGIC website - V1.0
 
 Static, mobile-first bilingual landing page for the ARUS LOGIC brand. Built with HTML, CSS and vanilla JavaScript; no framework, backend, paid service or build step is required.
 
