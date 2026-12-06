@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 180" role="img" aria-labelledby="title">
+  <title id="title">ARUS LOGIC</title>
+  <path fill="#f3f7f8" fill-rule="evenodd" d="M8 148 67 24h31l58 124h-34l-15-34H58l-16 34H8Zm65-61h23L84 57 73 87Z"/>
+  <path fill="#21c4d0" d="m111 54 25-16 49 70-23 16-15-21-23 45H68l13-28h28l22-42-20-24Z"/>
+  <text x="214" y="116" fill="#f3f7f8" font-family="Manrope, Arial, sans-serif" font-size="78" font-weight="700" letter-spacing="7">ARUS</text>
+  <text x="485" y="116" fill="#21c4d0" font-family="Manrope, Arial, sans-serif" font-size="78" font-weight="700" letter-spacing="7">LOGIC</text>
+</svg>
+
