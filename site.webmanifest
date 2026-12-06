@@ -1,0 +1,11 @@
+{
+  "name": "ARUS LOGIC - Smart Solutions. Real Impact.",
+  "short_name": "ARUS LOGIC",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#080d12",
+  "theme_color": "#080d12",
+  "icons": [{"src": "assets/favicon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any"}]
+}
+
