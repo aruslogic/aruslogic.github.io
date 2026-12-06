@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 132" role="img" aria-labelledby="title desc">
+  <title id="title">ARUSLOGIC</title>
+  <desc id="desc">Smart Solutions. Real Impact.</desc>
+  <g fill="none" stroke="#69e0d0" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M28 87 63 18l35 69M43 59h40"/>
+    <path d="M17 101h92" opacity=".55"/>
+  </g>
+  <text x="132" y="70" fill="#edf3f3" font-family="Arial, Helvetica, sans-serif" font-size="52" font-weight="700" letter-spacing="5">ARUS<tspan fill="#69e0d0">LOGIC</tspan></text>
+  <path d="M134 87h22" stroke="#d7bd84" stroke-width="2"/>
+  <text x="165" y="93" fill="#91a0a6" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="500" letter-spacing="3.1">SMART SOLUTIONS. REAL IMPACT.</text>
+</svg>
+
