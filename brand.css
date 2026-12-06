@@ -1,0 +1,4 @@
+.brand img{width:180px;height:43px;object-fit:contain;border-radius:0}
+.footer-brand img{width:160px;height:38px}
+@media(max-width:620px){.brand img{width:137px;height:33px}.footer-brand img{width:145px;height:34px}}
+
