@@ -1,2 +1,17 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630"><defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#0a171b"/><stop offset="1" stop-color="#080d12"/></linearGradient><pattern id="p" width="48" height="48" patternUnits="userSpaceOnUse"><path d="M48 0H0v48" fill="none" stroke="#69e0d0" stroke-opacity=".08"/></pattern></defs><rect width="1200" height="630" fill="url(#g)"/><rect width="1200" height="630" fill="url(#p)"/><circle cx="936" cy="325" r="185" fill="none" stroke="#69e0d0" stroke-opacity=".2"/><ellipse cx="936" cy="325" rx="220" ry="110" fill="none" stroke="#69e0d0" stroke-opacity=".35" transform="rotate(-24 936 325)"/><circle cx="936" cy="325" r="86" fill="#0d201f" stroke="#69e0d0" stroke-opacity=".8"/><path d="m936 271-37 74h20l17-37 18 37h20l-38-74Z" fill="none" stroke="#69e0d0" stroke-width="5" stroke-linejoin="round"/><text x="90" y="160" fill="#69e0d0" font-family="Arial,sans-serif" font-weight="700" font-size="20" letter-spacing="7">ARUS LOGIC</text><text x="86" y="292" fill="#edf3f3" font-family="Arial,sans-serif" font-weight="600" font-size="72" letter-spacing="-3">Smart Solutions.</text><text x="86" y="380" fill="#69e0d0" font-family="Arial,sans-serif" font-weight="500" font-size="72" letter-spacing="-3">Real Impact.</text><text x="90" y="454" fill="#91a0a6" font-family="Arial,sans-serif" font-size="23">Practical digital tools, web apps and workflow solutions.</text><text x="90" y="556" fill="#718087" font-family="monospace" font-size="15" letter-spacing="3">ARUSLOGIC.GITHUB.IO</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <rect width="1200" height="630" fill="#f5f3ed"/>
+  <path d="M740 0h460v630H740z" fill="#23483b"/>
+  <path d="M823 149c138-130 263 24 176 123-54 61-147 13-102-36 27-30 64-7 51 15" fill="none" stroke="#c8b38f" stroke-opacity=".55" stroke-width="2"/>
+  <circle cx="1000" cy="315" r="172" fill="none" stroke="#f5f3ed" stroke-opacity=".11"/>
+  <circle cx="1000" cy="315" r="128" fill="none" stroke="#f5f3ed" stroke-opacity=".14"/>
+  <text x="86" y="121" fill="#1c211e" font-family="Arial,sans-serif" font-size="30" font-weight="700" letter-spacing="7">ARUS</text>
+  <text x="216" y="121" fill="#23483b" font-family="Arial,sans-serif" font-size="30" font-weight="700" letter-spacing="7">LOGIC</text>
+  <path d="M88 164h56" stroke="#b5754c" stroke-width="2"/>
+  <text x="86" y="286" fill="#1c211e" font-family="Georgia,serif" font-size="74">Digital products</text>
+  <text x="86" y="376" fill="#23483b" font-family="Georgia,serif" font-size="74" font-style="italic">for real work.</text>
+  <text x="90" y="451" fill="#68716b" font-family="Arial,sans-serif" font-size="23">Independent digital studio � Malaysia</text>
+  <text x="90" y="558" fill="#68716b" font-family="monospace" font-size="15" letter-spacing="3">ARUSLOGIC.GITHUB.IO</text>
+  <text x="960" y="333" fill="#f5f3ed" font-family="Georgia,serif" font-size="90" opacity=".88">A/L</text>
+  <text x="875" y="524" fill="#f5f3ed" font-family="monospace" font-size="12" letter-spacing="3" opacity=".7">BUILT WITH INTENTION</text>
+</svg>
 

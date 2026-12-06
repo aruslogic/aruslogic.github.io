@@ -1,11 +1,18 @@
 {
-  "name": "ARUS LOGIC \u2014 Smart Solutions. Real Impact.",
+  "name": "ARUS LOGIC - Digital products for real work",
   "short_name": "ARUS LOGIC",
   "start_url": "/",
   "scope": "/",
   "display": "standalone",
-  "background_color": "#080d12",
-  "theme_color": "#080d12",
-  "icons": [{"src": "assets/favicon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any"}]
+  "background_color": "#f5f3ed",
+  "theme_color": "#f5f3ed",
+  "icons": [
+    {
+      "src": "assets/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
 }
 
