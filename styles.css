@@ -144,7 +144,7 @@ h1 em, h2 em { color: var(--forest); font-weight: 700; font-style: normal; }
 .project-kind { color: var(--copper); font: 7px var(--mono); letter-spacing: .1em; }
 .project-info h3 { margin: 5px 0 0; font: 600 25px var(--serif); letter-spacing: -.035em; }
 .project-featured h3 { font-size: 36px; font-weight: 600; }
-.project-info p { max-width: 470px; margin: 11px 0 16px; color: #69736c; .project-info p { max-width: 470px; margin: 11px 0 16px; color: #69736c; font-size: 12px; line-height: 1.8; }
+.project-info p { max-width: 470px; margin: 11px 0 16px; color: #69736c; font-size: 12px; line-height: 1.8; }
 .project-arrow { width: 34px; height: 34px; flex: 0 0 34px; display: grid; place-items: center; border: 1px solid rgba(35,72,59,.25); border-radius: 50%; color: var(--forest); font-size: 16px; transition: background .2s, color .2s; }
 .project-arrow:hover { background: var(--forest); color: white; }
 .tags { display: flex; flex-wrap: wrap; gap: 7px; }
